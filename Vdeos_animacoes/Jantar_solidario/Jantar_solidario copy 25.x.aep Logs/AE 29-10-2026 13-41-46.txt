@@ -1,0 +1,17 @@
+Adobe After Effects v25.6 Windows 64 render log for project “Jantar_solidario copy 25.x.aep”
+
+Rendering started on 29/10/2026 at 13:41:46
+
+  29/10/2026 13:41:46: Starting composition “Comp 1”.
+
+  Output To: C:\Users\Kikulo\Desktop\TITO\May\Comp 1_2.mp4    29/10/2026 13:47:35: Finished composition “Comp 1”.
+
+
+  29/10/2026 13:47:36: Starting composition “Comp 1”.
+
+  Output To: C:\Users\Kikulo\Desktop\TEA\TEA_GITHUB\Vdeos_animacoes\Comp 1_1.mp4    29/10/2026 13:48:08: Finished composition “Comp 1”.
+
+
+  Total Time Elapsed: 6 Min, 21 Sec
+Log closed on 29/10/2026 at 13:48:08
+
